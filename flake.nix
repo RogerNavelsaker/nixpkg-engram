@@ -25,7 +25,7 @@
     flake-utils.lib.eachDefaultSystem (system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
-        version = "3.8.0";
+        version = "3.9.0";
 
         osMap = {
           "x86_64-linux" = "linux_amd64";
@@ -35,10 +35,10 @@
         };
 
         hashMap = {
-          "x86_64-linux" = "e2150199005ebb5b8177eae293497f5e9e798891b31e1a10d1ac5c68e0a57738";
-          "aarch64-linux" = "adb1ddc2d89e02d15df55618f40f44cc1d919614ce9b06f0db2194afbff6230a";
-          "x86_64-darwin" = "071f251b347b9ae16f41f01be37571ebaa8d1edc8909a66114af79dbfc925d56";
-          "aarch64-darwin" = "2de91724207d8db7dbcc7aee17def5d601e13e47b08472f4cd4973047643dc15";
+          "x86_64-linux" = "aaea383d0c99e7c134718c79326c748891672d1387b6e42c1e429ed00aa3eb98";
+          "aarch64-linux" = "dd22b881e94f06285081b69ee9ea4d9f3a4655d23353b3879de614cbf1b2c68a";
+          "x86_64-darwin" = "ac3e29c2f44c7d3304b4cad306ec41876373b3cd2298941fc1cb9b7b82a18e2d";
+          "aarch64-darwin" = "15a48f57596e7b31d409c7e0f4a73e442ee88eee18bb8b16eae26a5c6dd15ee0";
         };
 
         target = osMap.${system} or (throw "Unsupported system: ${system}");
